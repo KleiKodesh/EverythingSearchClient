@@ -1,0 +1,6 @@
+C:\Users\Public\Documents\KleiKodeshProject\KitveiHakodesh\CSharpBackend\EverythingSearchClient\EverythingSearchClient\bin\Release\EverythingSearchClient.dll
+C:\Users\Public\Documents\KleiKodeshProject\KitveiHakodesh\CSharpBackend\EverythingSearchClient\EverythingSearchClient\bin\Release\EverythingSearchClient.pdb
+C:\Users\Public\Documents\KleiKodeshProject\KitveiHakodesh\CSharpBackend\EverythingSearchClient\EverythingSearchClient\obj\x86\Release\EverythingSearchClient.csproj.AssemblyReference.cache
+C:\Users\Public\Documents\KleiKodeshProject\KitveiHakodesh\CSharpBackend\EverythingSearchClient\EverythingSearchClient\obj\x86\Release\EverythingSearchClient.csproj.CoreCompileInputs.cache
+C:\Users\Public\Documents\KleiKodeshProject\KitveiHakodesh\CSharpBackend\EverythingSearchClient\EverythingSearchClient\obj\x86\Release\EverythingSearchClient.dll
+C:\Users\Public\Documents\KleiKodeshProject\KitveiHakodesh\CSharpBackend\EverythingSearchClient\EverythingSearchClient\obj\x86\Release\EverythingSearchClient.pdb
